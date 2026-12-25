@@ -44,7 +44,7 @@ feature_list = [
     # 'report_credit_v3_fea',
     # 'repayment_performance_fea',
     # 'bill_v1_fea',
-    'bill_v2_fea',
+    # 'bill_v2_fea',
     # 'credit_rule_fea',
     # 'neo4j_relation_fea_ext',
     # 'loan_info_fea',
@@ -53,14 +53,44 @@ feature_list = [
     # 'report_credit_first_v4_6_fea',
     # 'report_credit_first_v4_4_fea',
     # 'report_credit_first_v4_1_fea',
+    # 'report_credit_first_v4_2_fea',
+    # 'report_credit_first_v4_3_fea',
+    # 'report_credit_first_v4_4_fea',
+    # 'report_credit_first_v4_5_fea',
+    # 'report_credit_first_v4_6_fea',
+    # 'loan_movement_fea_v1',
     # 'report_credit_first_v4_3_fea',
     # 'origin_repayment_flow_v1_1_fea',
     # 'rule_history_loan_performance_v3_fea',
+    'model_result',
+    # 'app_category_fea',
+    #  'mx_app_tgi_v8_fea',
+    #  'mx_credit_history_fea_v1_0',
+     # 'mx_credit_history_fea_v1_2',
+     # 'mx_credit_history_fea_v1_3',
+     # 'mx_credit_history_fea_v1_4',
+     # 'report_credit_v3_fea'
+     # 'card_loan_v1_fea_model'
+     # 'no_card_give_loan_fea'
+    # 'mx_credit_person_info_fea'
+    # ,'mx_credit_query_fea_v2_1'
+    # ,'mx_credit_query_fea_v2_2'
+    # 'mx_credit_history_fea_v2_0'
+    # ,'mx_credit_history_fea_v2_1'
+    # ,'mx_credit_history_fea_v2_2'
+    # ,'mx_credit_history_fea_v2_3'
+    # ,'mx_credit_history_fea_v2_4'
+    # 'rule_loan_behavior_fea_v1'
+    # 'person_info'
 
 ]
 
 """
 朱江敏 15215179188
+panfanfan 18616852761
+王尚程  18614002904
+唐倩倩 18610586282
+
 """
 
 def request_api(feature):
@@ -71,7 +101,7 @@ def request_api(feature):
         'intersection_col': '',
         'url': 'https://oapi.dingtalk.com/robot/send?access_token=288f03a8229a24b1f6a8dd8c6b250d82671f865fbd37fcbb178cc5a294397bbc',
         'sec': 'SEC168515483ed15c1b498ddfa8a3048dd789619f6e5a965e4ffd557e1055e2fb50',
-        'at_user': '15215179188',
+        'at_user': '18616852761',
         'full_fire': 0,
         'is_full_msg': 0,
         'level': 2,

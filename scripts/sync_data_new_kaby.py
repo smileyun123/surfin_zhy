@@ -110,7 +110,9 @@ feature_list = [
     # 'loan_recall_fea',
     # 'icekredit_mex_postloan_behavior_fea'
     # 'mx_competitor_app_behavior_v1_fea'
-    # 'tt18_credit_score_fea'
+    # 'tt18_credit_score_fea'，
+    # 'icekredit_mex_postloan_behavior_fea'
+
 
 
 
@@ -124,7 +126,7 @@ feature_list = [
 王尚程 wangshangcheng
 郑琴 19232167728
 谭瑞：13611923194 
-
+瞿学新 17717831031
 
 """
 def request_api(feature):

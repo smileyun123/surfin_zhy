@@ -254,6 +254,7 @@ feature_list = [
     # 'mx_competitor_app_behavior_v1_fea'
     # 'rule_history_loan_performance_v10_fea',
     # 'credit_v3_fea'
+    # 'tt18_credit_score_fea'
 ]
 
 
@@ -281,7 +282,7 @@ def request_api(feature):
             'intersection_col': '',
             'url': 'https://oapi.dingtalk.com/robot/send?access_token=288f03a8229a24b1f6a8dd8c6b250d82671f865fbd37fcbb178cc5a294397bbc',
             'sec': 'SEC168515483ed15c1b498ddfa8a3048dd789619f6e5a965e4ffd557e1055e2fb50',
-            'at_user': '18382327260',
+            'at_user': '15026941139',
             'full_fire': 0,
             'is_full_msg': 0,
             'level': 2,

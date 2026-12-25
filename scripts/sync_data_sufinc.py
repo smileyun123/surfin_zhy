@@ -79,7 +79,8 @@ feature_list = [
     # 'id_repayment_behavior_fea',
     # 'phone_apply_behavior_fea',
     # 'phone_repayment_behavior_fea',
-    'model_result',
+    # 'model_result',
+    # 'te_model_result',
     # 'app_category_fea',
     # 'device_attribute_fea',
     # 'kaby_app_score_fea',
@@ -90,7 +91,7 @@ feature_list = [
     # 'phone_apply_behavior_fea',
     # 'phone_mem_fea'
     # 'qa_info_fea',
-    # 'transaction_monitor_fea',
+    'transaction_monitor_fea',
     # 'authority_blacklist_fea',
     # 'app_google_play_info',
     # 'bill_v1_fea_te',
@@ -98,11 +99,59 @@ feature_list = [
     # 'bill_v3_fea_te',
     # 'loan_movement_fea_v2_te',
     # 'loan_movement_fea_v1_te',
+    # "person_info",
+    # "pld_txn_model_fea_1",
+    # "pld_txn_model_fea",
+    # "deposit_card_fea_te",
+    # "rc_data_nubarium_ocr_id_card_fea",
+    # "new_anti_fraud_fea",
+    # "rule_ocr_id_card_information_fea",
+    # "new_anti_fraud_selfmodel_fea",
+    # "deposit_card_recharge_fea_te",
+    # "deposit_card_fea_te",
+    # 'mx_credit_person_info_fea'
+    # ,'mx_credit_query_fea_v2_1'
+    # ,'mx_credit_query_fea_v2_2'
+    # 'mx_credit_history_fea_v2_0'
+    # ,'mx_credit_history_fea_v2_1'
+    # 'mx_credit_history_fea_v2_2'
+    # ,'mx_credit_history_fea_v2_3'
+    # ,'mx_credit_history_fea_v2_4',
+    # 'mx_credit_person_info_fea_te'
+    # ,'mx_credit_query_fea_v2_1_te'
+    # ,'mx_credit_query_fea_v2_2_te'
+    # 'mx_credit_history_fea_v2_0_te'
+    # ,'mx_credit_history_fea_v2_1_te'
+    # ,'mx_credit_history_fea_v2_2_te'
+    # ,'mx_credit_history_fea_v2_3_te'
+    # ,'mx_credit_history_fea_v2_4_te'
+    # 'report_credit_cold_start_v1_fea'
+    # 'credit_report_cluster_fea',
+    # 'mexico_credit_report_fea',
+    # 'mx_credit_history_fea_v1_0',
+    # 'mx_credit_history_fea_v1_1',
+    # 'mx_credit_history_fea_v1_2',
+    # 'mx_credit_history_fea_v1_3',
+    # 'mx_credit_history_fea_v1_4',
+    # 'mx_credit_query_fea',
+    # 'report_credit_fea2',
+    # 'report_credit_first_v4_1_fea',
+    # 'report_credit_first_v4_2_fea',
+    # 'report_credit_first_v4_3_fea',
+    # 'report_credit_first_v4_4_fea',
+    # 'report_credit_first_v4_5_fea',
+    # 'report_credit_first_v4_6_fea',
+    # 'report_credit_v3_fea',
+    # 'user_tag_fea_te',
+    # 'rc_data_ice_credit_post_loan_fea',
+    # 'rc_data_ice_repay_ability_fea',
 
 ]
 
 """
 朱江敏 15215179188
+潘芳芳 18616852761
+王尚程 18614002904
 """
 def request_api(feature):
     data_dict = {
